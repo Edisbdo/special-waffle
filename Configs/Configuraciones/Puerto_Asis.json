@@ -1,0 +1,34 @@
+{
+  "municipio": "Puerto_Asis",
+  "tiene_especiales": true,
+  "esquema": "quimbaya",
+
+  "columnas_especiales": {
+    "producto": "COD CLIENTE",
+    "grupo":    "TARIFA LIQ"
+  },
+
+  "mapeo_columnas": {
+    "zona":           "ZONA",
+    "producto":       "COD CLIENTE",
+    "uso":            "NOM TARIFA",
+    "estrato":        "NOM TARIFA",
+    "consumo":        "CONSUMO KWH LIQ",
+    "valor_energia":  "CONSUMO VR LIQ",
+    "valor_cobrado":  "VR ALUMBRADO"
+  },
+
+  "mapeo_nom_tarifa": {
+    "RESIDENCIAL ESTRATO 1": { "uso": "1-RESIDENCIAL", "estrato": 1 },
+    "RESIDENCIAL ESTRATO 2": { "uso": "1-RESIDENCIAL", "estrato": 2 },
+    "RESIDENCIAL ESTRATO 3": { "uso": "1-RESIDENCIAL", "estrato": 3 },
+    "TARIFA ESPECIAL - R2":  { "uso": "1-RESIDENCIAL", "estrato": 2 },
+    "COMERCIAL":             { "uso": "2-COMERCIAL",   "estrato": -1 },
+    "INDUSTRIAL":            { "uso": "3-INDUSTRIAL",  "estrato": -1 },
+    "OFICIAL":               { "uso": "4-OFICIAL",     "estrato": -1 },
+    "NO RESIDENCIAL":        { "uso": "5-NO RESIDENCIAL", "estrato": -1 },
+    "EXENTO DE PAGO":        { "uso": "2-COMERCIAL",   "estrato": -1 }
+  },
+
+  "prefijos_zona": []
+}

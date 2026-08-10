@@ -1,0 +1,37 @@
+{
+  "municipio": "Pueblorrico",
+  "tiene_especiales": true,
+  "columnas_especiales": {
+    "producto": "Producto",
+    "grupo":    "GRUPO"
+  },
+  "mapeo_posicion": {
+    "0":  "Tipo de Zona",
+    "1":  "Nombre Responsable",
+    "3":  "Producto",
+    "5":  "Nombre Uso",
+    "7":  "Nombre Estrato",
+    "14": "Unidades Cobradas",
+    "21": "Valor Tarifa/Consumo"
+  },
+  "mapeo_usos": {
+    "RESIDENCIAL":          "1-RESIDENCIAL",
+    "COMERCIAL":            "2-COMERCIAL",
+    "INDUSTRIAL":           "3-INDUSTRIAL",
+    "OFICIAL":              "4-OFICIAL",
+    "EXENTA":               "5-EXENTA",
+    "AUTOCONSUMOS EPM":     "7-AUTOCONSUMOS EPM",
+    "GRUPO A1":             "8- GRUPO A1",
+    "GRUPO A2":             "9- GRUPO A2",
+    "GRUPO A3":             "10- GRUPO A3",
+    "CONSUMOS EPMTELCO":    "11-CONSUMOS EPMTELCO",
+    "OFICIAL EPM":          "11-OFICIAL EPM",
+    "ESPECIAL":             "12-ESPECIAL"
+  },
+  "prefijos_zona": ["1-", "2-"],
+  "zona_unica": "NO APLICA",
+  "mapeo_columnas_tarifas": {
+    "Rango_Inicial": "Rango_Inicial_KWH",
+    "Rango_Final":   "Rango_Final_KWH"
+  }
+}

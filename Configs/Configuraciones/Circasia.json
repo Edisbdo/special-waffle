@@ -1,0 +1,36 @@
+{
+  "municipio": "Circasia",
+  "tiene_especiales": true,
+  "esquema": "quimbaya",
+
+  "columnas_especiales": {
+    "producto": "COD CLIENTE",
+    "grupo":    "TARIFA LIQ"
+  },
+
+  "mapeo_columnas": {
+    "zona":           "ZONA",
+    "producto":       "COD CLIENTE",
+    "uso":            "NOM TARIFA",
+    "estrato":        "NOM TARIFA",
+    "consumo":        "CONSUMO KWH LIQ",
+    "valor_energia":  "CONSUMO VR LIQ",
+    "valor_cobrado":  "VR ALUMBRADO"
+  },
+
+  "uso_no_residencial": "2-COMERCIAL",
+
+  "mapeo_nom_tarifa": {
+    "RESIDENCIAL ESTRATO 1": { "uso": "1-RESIDENCIAL", "estrato": 1 },
+    "RESIDENCIAL ESTRATO 2": { "uso": "1-RESIDENCIAL", "estrato": 2 },
+    "RESIDENCIAL ESTRATO 3": { "uso": "1-RESIDENCIAL", "estrato": 3 },
+    "RESIDENCIAL ESTRATO 4": { "uso": "1-RESIDENCIAL", "estrato": 4 },
+    "RESIDENCIAL ESTRATO 5": { "uso": "1-RESIDENCIAL", "estrato": 5 },
+    "RESIDENCIAL ESTRATO 6": { "uso": "1-RESIDENCIAL", "estrato": 6 },
+    "NO RESIDENCIAL GENERAL": { "uso": "2-COMERCIAL",   "estrato": -1 },
+    "RURAL DISPERSO 1":       { "uso": "5-RESIDENCIAL RURAL", "estrato": 1 },
+    "RURAL DISPERSO 2":       { "uso": "5-RESIDENCIAL RURAL", "estrato": 2 }
+  },
+
+  "prefijos_zona": []
+}

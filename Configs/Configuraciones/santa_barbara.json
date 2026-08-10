@@ -1,0 +1,27 @@
+{
+  "municipio": "Santa Bárbara",
+  "tiene_especiales": true,
+  "columnas_especiales": {
+    "producto": "PRODUCTO",
+    "grupo":    "GRUPO"
+  },
+  "mapeo_posicion": {
+    "0":  "Tipo de Zona",
+    "1":  "Nombre Usuario",
+    "3":  "Producto",
+    "5":  "Nombre Uso",
+    "7":  "Nombre Estrato",
+    "14": "Unidades Cobradas",
+    "21": "Valor Tarifa/Consumo"
+  },
+  "mapeo_usos": {
+    "RESIDENCIAL":              "1-RESIDENCIAL",
+    "COMERCIAL":                "2-COMERCIAL",
+    "INDUSTRIAL":               "3-INDUSTRIAL",
+    "OFICIAL":                  "4-OFICIAL",
+    "ESPECIAL":                 "12-ESPECIAL",
+    "OFICIAL EPM":              "11-OFICIAL EPM",
+    "ENERGIA BOMBEO ACUEDUCTO": "13-ENERGIA BOMBEO ACUEDUCTO"
+  },
+  "prefijos_zona": ["1-", "2-"]
+}
