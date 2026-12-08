@@ -1,0 +1,4 @@
+PyQt5>=5.15.0
+pandas>=2.2.0
+openpyxl>=3.0.0
+python-calamine>=0.2.3

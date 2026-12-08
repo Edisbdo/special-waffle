@@ -10,7 +10,7 @@ from typing import Optional
 from PyQt5.QtWidgets import (
     QApplication, QWidget, QVBoxLayout, QHBoxLayout,
     QComboBox, QPushButton, QLabel, QFrame, QProgressBar,
-    QMessageBox, QDialog, QGridLayout,
+    QMessageBox, QDialog, QGridLayout, QTabWidget,
 )
 from PyQt5.QtCore import QThread, pyqtSignal, Qt
 from PyQt5.QtGui import QPixmap
@@ -31,6 +31,11 @@ DIR_USERS   = PROJECT_ROOT / "Datos" / "usuarios"
 
 # Carpeta del logo (dentro de la carpeta del script)
 DIR_LOGO = SCRIPT_DIR / "assets"
+
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from ui.tab_cartera import TabCartera
 
 
 # ============================================================
@@ -374,7 +379,11 @@ class VentanaPrincipal(QWidget):
         self.btn_calcular.clicked.connect(self._iniciar_calculo)
         c_layout.addWidget(self.btn_calcular)
 
-        root.addWidget(content)
+        tabs = QTabWidget()
+        tabs.setObjectName("MainTabs")
+        tabs.addTab(content, "Impuesto AP")
+        tabs.addTab(TabCartera(), "Cartera")
+        root.addWidget(tabs)
 
         footer = QFrame()
         footer.setObjectName("Footer")
